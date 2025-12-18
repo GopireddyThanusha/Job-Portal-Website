@@ -1,0 +1,113 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #fbfcff;
+   
+    min-height:100vh;
+    width:100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+
+.container {
+    margin: 50px auto;
+    width: 50%;
+    background: rgb(56, 52, 58);
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+h1,p {
+    color: #fdfbfb;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: rgb(12, 11, 11);
+    background-color:rgb(242, 241, 247);
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background-color: #90959c;
+}
+/* ===== Page Centering ===== */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== Form Container ===== */
+.container {
+    background: #3b3940;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    /* 🔥 IMPORTANT FIX */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    max-width: 650px;
+    width: 100%;
+}
+
+/* ===== Headings ===== */
+.container h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.container h3 {
+    margin-top: 20px;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+/* ===== Google Form iframe ===== */
+.container iframe {
+    width: 100%;
+    max-width: 540px;
+    height: 800px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* ===== Button ===== */
+.container .btn {
+    background: white;
+    color: #3b3940;
+    padding: 12px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.container .btn:hover {
+    background: #e0e0e0;
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 600px) {
+    .container iframe {
+        height: 600px;
+    }
+}

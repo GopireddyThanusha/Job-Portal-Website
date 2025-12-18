@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub website Design</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Your existing CSS -->
+    <link rel="stylesheet" href="job.css">
+
+    <!-- Inline styles kept AS IS -->
+    <style>
+        .blink { animation: blinker 15s linear infinite; color: rgb(33, 6, 6); font-family: sans-serif; }
+        .blink1 { animation: blinker 12s linear infinite; color: rgb(33, 6, 6); font-family: sans-serif; }
+        .blink2 { animation: blinker 10s linear infinite; color: rgb(33, 6, 6); font-family: sans-serif; }
+        @keyframes blinker { 50% { opacity:0; } }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<section class="sub-header">
+    <nav>
+        <a><h2 class="logo">CareerHub</h2></a>
+
+        <!-- Hamburger icon (added) -->
+        <i class="fa fa-bars" id="menu-btn" onclick="showMenu()"></i>
+
+        <!-- nav links (ONLY id added) -->
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" id="close-btn" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="home.html"><h3>HOME</h3></a></li>
+                <li><a href="aboutus.html"><h3>ABOUT US</h3></a></li>
+                <li><a href="ourservices.html"><h3>OUR SERVICES</h3></a></li>
+                <li><a href="Job.html"><h3>JOB OPENINGS</h3></a></li>
+                <li><a href="training.html"><h3>TRAINING PROGRAMS</h3></a></li>
+                <li><a href="contact.html"><h3>CONTACT US</h3></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <h1 style="color: aliceblue;">
+        Job Openings<br><br>
+        "Looking for your next big career move?"
+    </h1>
+</section>
+
+<!-- ================= MAIN CONTENT (UNCHANGED) ================= -->
+<section style="padding: 2cm;">
+    <div class="container job-card">
+        <h1>Welcome to Our Job Portal</h1><br>
+        <p>"Every opinion counts—let yours be heard!"</p>
+        <a href="form1.html" class="btn">Let’s Go</a>
+    </div>
+</section>
+
+
+<br><br>
+
+<!-- ================= FOOTER (UNCHANGED) ================= -->
+<section class="footer">
+    <footer>
+        <h1 style="color:black; padding: 0.5cm;">
+            "Opportunities don’t happen, you create them."
+        </h1><br>
+
+        <img src="https://reshapp.in/wp-content/uploads/2020/12/1-21-1.png" width="200" height="200">
+    </footer>
+
+    <p><h3><b>"Your skills deserve the perfect job!"</b></h3></p>
+
+    <div class="icons">
+        <i style="font-size:20px;color:blue" class="fa">&#xf082;</i>
+        <i style="font-size:20px;color:rgb(43, 17, 192)" class="fa">&#xf081;</i>
+        <a href="https://www.instagram.com/reshapp_software_solutions">
+            <i style="font-size:20px;color:brown" class="fa">&#xf16d;</i>
+        </a>
+        <a href="https://www.linkedin.com">
+            <i style="font-size:20px;color:rgb(79, 6, 214)" class="fa">&#xf08c;</i>
+        </a>
+
+        <div class="additional-footer">
+            <span class="footer-text">
+                © 2025 ReshApp Software Solutions Pvt. Ltd. All rights reserved.
+                Design and Develop by RESHAPP
+            </span>
+        </div>
+    </div>
+</section>
+
+<!-- ================= JS (ONLY FOR NAV) ================= -->
+<script>
+    var navlinks = document.getElementById("navlinks");
+
+    function showMenu() {
+        navlinks.style.right = "0";
+    }
+
+    function hideMenu() {
+        navlinks.style.right = "-250px";
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub website Design</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="aboutus.css">
+
+    <style>
+        .blink { animation: blinker 15s linear infinite; }
+        .blink1 { animation: blinker 12s linear infinite; }
+        .blink2 { animation: blinker 10s linear infinite; }
+        @keyframes blinker { 50% { opacity: 0; } }
+    </style>
+</head>
+
+<body>
+
+<section class="sub-header">
+    <nav>
+        <h2 class="logo">CareerHub</h2>
+
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourservices.html">OUR SERVICES</a></li>
+                <li><a href="job.html">JOB OPENINGS</a></li>
+                <li><a href="training.html">TRAINING PROGRAMS</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+
+    <h1>About Us</h1>
+    <h3>"Our Story, Our Mission, Our Promise."</h3>
+</section>
+
+<section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1 class="blink">Our Hub for Company Training and Job Openings..</h1>
+            <h2>Welcome to CareerHub!</h2>
+            <p>
+                At CareerHub, we are dedicated to empowering individuals by bridging
+                the gap between education and employment.<br><br>
+
+                <b>For Employees:</b> We provide a collaborative space for employees
+                to connect, share knowledge, and enhance productivity.<br><br>
+
+                <b>For Students:</b> Certified training programs and placement support.
+            </p>
+        </div>
+
+        <div class="about-col">
+            <img class="blink1"
+                 src="https://thumbs.dreamstime.com/b/three-confident-boys-girls-students-employees-who-stand-w-successful-colleagues-managers-company-two-men-women-full-97573753.jpg">
+        </div>
+    </div>
+</section>
+
+<section class="about-us">
+    <div class="row">
+        <div class="about-col1">
+            <img class="blink2"
+                 src="https://monsterspost.com/wp-content/uploads/2019/12/receiving.png">
+        </div>
+
+        <div class="about-col1">
+            <h1 class="blink">WHY YOU CHOOSE US</h1>
+            <h2>YOUR GATEWAY TO TECH-POWERED SUCCESS</h2>
+
+            <button>Comprehensive Training Programs</button>
+            <button>Provides Recognized Certifications</button>
+            <button>Placement Support</button>
+            <button>Community Focus</button>
+            <button>Integrated Platform for Growth</button>
+            <button>Accessible and Affordable</button>
+        </div>
+    </div>
+</section>
+
+<section class="about-us">
+    <div class="row">
+        <div class="about-col3">
+            <i class="fa fa-eye"></i>
+            <h1>Vision</h1>
+            <p>
+                To be a trusted platform that fosters professional growth
+                and creates pathways for success.
+            </p>
+        </div>
+
+        <div class="about-col3">
+            <h5><img src="https://cdn-icons-png.freepik.com/256/1628/1628441.png"></h5>
+            <h1>Mission</h1>
+            <p>
+                To inspire and equip individuals with skills and opportunities
+                to thrive in a competitive world.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="footer">
+    <h4>"Your Gateway to Learning, Growth, and Career Success"</h4>
+    <h2>Let's Stay Connected</h2>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+    </div>
+
+    <div class="additional-footer">
+        © 2025 JOB PORTAL All rights reserved.
+    </div>
+</section>
+
+<script>
+    var navlinks = document.getElementById("navlinks");
+    function showMenu() {
+        navlinks.style.right = "0";
+    }
+    function hideMenu() {
+        navlinks.style.right = "-220px";
+    }
+</script>
+
+</body>
+</html>

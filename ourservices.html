@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerHub | Our Services</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="ourservices.css">
+
+</head>
+<body>
+
+<section class="sub-header9">
+    <nav>
+        <h2 class="logo">CareerHub</h2>
+
+        <!-- Hamburger -->
+        <i class="fa fa-bars menu-toggle" onclick="openMenu()"></i>
+
+        <div class="nav-links" id="navLinks">
+            <!-- Close -->
+            <i class="fa fa-times close-btn" onclick="closeMenu()"></i>
+            <ul>
+               <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourservices.html">OUR SERVICES</a></li>
+                <li><a href="job.html">JOB OPENINGS</a></li>
+                <li><a href="training.html">TRAINING PROGRAMS</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <h1>Our Services</h1>
+    <h2>"Transforming your vision into reality"</h2>
+</section>
+
+<!-- ================= CAROUSEL ================= -->
+<div class="wrapper">
+    <ul class="carousel">
+        <li class="card">
+            <div class="img"><img src="https://tse1.mm.bing.net/th?id=OIP.t_7-UqH_41xS-s1Tx-pwXgHaE8"></div>
+            <h2>Job Search Assistance</h2>
+            <span>Latest job openings across industries</span>
+        </li>
+
+        <li class="card">
+            <div class="img"><img src="https://tse2.mm.bing.net/th?id=OIP.XUBlRCqo93HC913CbGy7lgHaE8"></div>
+            <h2>Resume Writing</h2>
+            <span>Professional resume creation</span>
+        </li>
+
+        <li class="card">
+            <div class="img"><img src="https://tse1.mm.bing.net/th?id=OIP.HCE6QVuPPEfDg2hlLU0fRAHaFo"></div>
+            <h2>Interview Preparation</h2>
+            <span>One-on-one interview coaching</span>
+        </li>
+    </ul>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<section class="footer">
+    <footer>
+        <h2>Empowering Your Success 🎓</h2>
+        <img src="https://www.freepnglogos.com/uploads/logo-3d-png/3d-company-logos-design-logo-online-2.png" >
+    </footer>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+    </div>
+
+    <div class="additional-footer">
+        © 2025 JOB PORTAL All rights reserved.
+    </div>
+</section>
+
+<script>
+const navLinks = document.getElementById("navLinks");
+function openMenu(){ navLinks.classList.add("active"); }
+function closeMenu(){ navLinks.classList.remove("active"); }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* General sections */
+.sub-header9{
+    height: 50vh;
+    width:100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url("https://assets.mailshake.com/wp-content/uploads/2022/11/30175700/sales-training-program-hero.jpg");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+    padding-bottom: 50px;
+}
+.sub-header9 h1{
+    margin-top:100px;
+}
+.text-box h1{ font-size:52px; }
+.text-box p{ margin: 10px 0 40px; font-size:16px; color:white; }
+
+/* Navbar */
+nav{
+    display:flex;
+    padding:2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{ mix-blend-mode: multiply; width:90px; color: #f1efef; }
+.nav-links{
+    flex:1;
+    text-align:right;
+}
+.nav-links ul li{
+    list-style:none;
+    display:inline-block;
+    padding:12px 9px;
+    position: relative;
+}
+.nav-links ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+.nav-links ul li::after{
+    content:'';
+    width:0%;
+    height: 2px;
+    background:whitesmoke;
+    display:block;
+    margin:auto;
+    transition:0.5s;
+}
+.nav-links ul li:hover::after{ width:100%; }
+.logo{ color: white; text-decoration: none; font-size: 30px; font-style: bold; }
+
+/* Hero Buttons */
+.hero-btn, .hero-btn1{
+    display:inline-block;
+    text-decoration: none;
+    padding:5px 10px;
+    font-size: 13px;
+    border-radius: 10cm;
+    border-style: groove;
+    cursor:pointer;
+}
+.hero-btn{ color:white; border:1px solid white; background: transparent; }
+.hero-btn1{ color:#eaeaef; border: #0e1229; background-color: #1d1440; }
+.hero-btn:hover{ border:1px solid #c4b4b4; background:rgb(252, 252, 255); color: azure; }
+.hero-btn1:hover{ border:1px solid #3b3535; background:rgb(1, 9, 73); color: rgb(236, 244, 244); }
+
+/* Courses & Services */
+#course, #service{ display:grid; place-items:center; width:100%; }
+#course .box-container, #service .box-container{ display:flex; flex-wrap:wrap; justify-content:center; }
+#course .box, #service .box{ margin:1rem; border-radius: 1rem; padding:1rem; text-align:center; cursor:pointer; }
+#service .box{ display:flex; align-items:center; justify-content:flex-start; }
+#service .box .info{ padding-left: 1rem; border-left: 0.3rem solid #1d1440; }
+
+/* Footer */
+.footer{ width:100%; text-align:center; padding:20px 0; background-color: rgb(190, 190, 196); }
+.additional-footer{ background-color:#292727; color:#fff; text-align:center; padding:10px; font-weight:bold; }
+
+/* Hamburger Menu */
+#menu-btn, #close-btn{ display:none; font-size:2rem; cursor:pointer; }
+@media screen and (max-width:768px){
+    #menu-btn{ display:block; color:white; }
+    .nav-links{
+        position:fixed;
+        right:-250px;
+        top:0;
+        width:250px;
+        height:100%;
+        flex-direction:column;
+        align-items:flex-start;
+        padding-top:60px;
+        background-color:#1d1440;
+        transition:0.3s;
+        z-index:1000;
+    }
+    .nav-links ul{ flex-direction: column; width:100%; }
+    .nav-links ul li{ width:100%; padding:15px 20px; text-align:left; }
+    .nav-links ul li a h3{ font-size:1.2rem; color:white; }
+    #close-btn{
+        display:block;
+        position:absolute;
+        top:20px;
+        right:20px;
+        color:white;
+    }
+}
+
+/* Responsive fixes for sections */
+@media screen and (max-width:700px){
+    .row{ flex-direction:column; }
+    #course .box, #service .box{ width:90%; margin:1rem 0; flex-direction: column; }
+    #service .box img{ margin:0 auto 1rem; }
+    #service .box .info{ border-left:none; padding-left:0; text-align:center; }
+}
+/* Hamburger Menu */
+#menu-btn, #close-btn {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+@media screen and (max-width:768px){
+    #menu-btn { display: block; color: white; }
+
+    .nav-links {
+        position: fixed;
+        right: -250px;
+        top: 0;
+        width: 250px;
+        height: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 60px;
+        background-color: #1d1440;
+        transition: 0.3s;
+        z-index: 1000;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links ul li {
+        width: 100%;
+        padding: 15px 20px;
+        text-align: left;
+    }
+
+    .nav-links ul li a h3 {
+        font-size: 1.2rem;
+        color: white;
+    }
+
+    #close-btn {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        color: white;
+    }
+}

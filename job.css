@@ -1,0 +1,376 @@
+*{
+    margin:0;
+    padding:0;
+}
+.header{
+    min-height:100vh;
+    width:100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url("https://www.griffith.ie/sites/default/files/styles/main_hero_mobile/public/2023-12/course-page-header_0.jpg.webp?itok=4VRJsICP");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav{
+    display:flex;
+    padding:2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    mix-blend-mode: multiply;
+    width:90px;
+    color: #f1efef;
+
+}
+.nav-links{
+    flex:1;
+    text-align:right;
+}
+.nav-links ul li{
+    list-style:none;
+    display:inline-block;
+    padding:12px 9px;
+    position: relative;
+}
+.nav-links ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+.logo{
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-style: bold;
+    text-decoration: none;
+   
+}
+.nav-links ul li::after{
+    content:'';
+    width:0%;
+    height: 2px;
+    background:whitesmoke;
+    display:block;
+    margin:auto;
+    transition:0.5s;
+}
+.nav-links ul li:hover::after{
+    width:100%;
+}
+.text-box{
+    width:90%;
+    color:#fff;
+    position:absolute;
+    top:55%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+.text-box h1{
+    font-size:52px;
+}
+.text-box p{
+    margin: 10px 0 40px;
+    font-size:16px;
+    color:white;
+}
+.hero-btn{
+display:inline-block;
+text-decoration: none;
+color:white;
+border:1px solid white;
+padding:5px 10px;
+font-size: 13px;
+background: transparent;
+position:relative;
+cursor:pointer;border-radius: 10cm;border-style: groove;
+}
+.hero-btn:hover{
+    border:1px solid #c4b4b4;
+    background:rgb(59, 61, 78);
+    color: azure;
+}
+.sub-header{
+    height: 60vh;
+    width:100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url("https://www.griffith.ie/sites/default/files/styles/main_hero_mobile/public/2023-12/course-page-header_0.jpg.webp?itok=4VRJsICP");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+    padding-bottom: 10px;
+}
+.sub-header h1{
+    margin-top:90px;
+}
+/* section 2*/
+.sub-header1{
+    height: 0vh;
+    width:100%;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #020101;
+    padding-bottom: 100px;
+}
+.sub-header1 h1{
+    margin-top:30px;
+    text-align: center;
+    font-size: 40px;
+}
+.nav-links1{
+    flex:1;
+    text-align:center;
+}
+.nav-links1 ul li{
+    list-style:none;
+    display:inline-block;
+    padding:25px 20px;
+    position: relative;
+}
+.nav-links1 ul li a{
+    color: #0b0808;
+    text-decoration: none;
+    font-size: 20px;
+    text-align: center;
+}
+.logo{
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-style: bold;
+    text-decoration: none;
+   
+}
+.nav-links1 ul li::after{
+    content:'';
+    width:0%;
+    height: 2px;
+    background:rgb(22, 8, 8);
+    display:block;
+    margin:auto;
+    transition:0.5s;
+}
+.nav-links1 ul li:hover::after{
+    width:100%;
+
+}
+/*section3*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+.job-listing {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    
+}
+
+.job-card {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-color: #666;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #217588 ;
+}
+
+.job-card img {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+    border-radius: 50%;
+}
+
+.job-info {
+    flex-grow: 1;
+}
+
+.job-info h4 {
+    margin: 0;
+    font-size: 16px;
+    color: #ede7e7;
+    text-align:left ;
+}
+
+.job-info p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #fff7f7;
+    text-align:left ;
+}
+
+.apply-btn {
+    background-color:white;
+    color: #130c0c;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.apply-btn:hover {
+    background-color:#a1e2f1;
+}
+.job-card:hover{
+    background-color:rgb(8, 87, 93) ;
+    color: #000;
+
+} 
+/* section4 */
+footer{
+    text-align: center;
+    padding: 0px;
+    background-color: #f1f1f1;
+    height:0%;
+    width:100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url("https://img.freepik.com/free-photo/desk-workspace-with-various-elements_23-2148043270.jpg?ga=GA1.1.1046334376.1736253981&semt=ais_hybrid");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+}
+.footer{
+    width: 100%;
+    text-align: center;
+    padding: 0px 0;
+    color: #111111;
+    margin-bottom: 0px;
+    margin-top:-2px;
+    background-color: rgb(119, 118, 122);
+
+}
+header img, footer img {
+    max-width: 100px;
+    height: 100px;
+    animation: blink 1s infinite alternate;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.lo {
+    border:1px solid #f7f5f8;
+    background:transparent;
+    border-radius: 75px;
+    color: azure;
+    font-size: 20px;
+}
+
+.fa{
+    margin:0 13px;
+    padding :18px 0;
+    cursor: pointer;
+}
+.additional-footer {
+    background-color: #272626; /* Background color */
+    color: #fff; /* Text color */
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    position: relative;
+}
+/* ===== RESPONSIVE NAVBAR ONLY ===== */
+
+#menu-btn, #close-btn {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+
+    #menu-btn {
+        display: block;
+        color: white;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -250px;
+        width: 250px;
+        height: 100%;
+        background: #1d1440;
+        text-align: left;
+        z-index: 1000;
+        transition: 0.3s;
+        padding-top: 60px;
+    }
+
+    .nav-links ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links ul li {
+        padding: 15px 20px;
+        display: block;
+    }
+
+    #close-btn {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        color: white;
+    }
+}
+/* ===== Job Portal Second Section Styling ===== */
+
+.job-card {
+    max-width: 700px;
+    margin: auto;
+    background: #3b3940;
+    color: white;
+    padding: 10px 5px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+
+    /* 🔥 FIX */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+.job-card h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.job-card p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.job-card .btn {
+    display: inline-block;
+    background: white;
+    color: #3b3940;
+    padding: 12px 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.job-card .btn:hover {
+    background: #e5e5e5;
+}

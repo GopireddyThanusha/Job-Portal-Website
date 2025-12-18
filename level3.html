@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub - Job Openings</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="job1.css">
+</head>
+<body>
+
+    <section class="sub-header">
+        <nav>
+           <a><h2 class="logo">CareerHub</h2></a>
+           <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html"><h3>HOME</h3></a></li>
+                    <li><a href="aboutus.html"><h3>ABOUT US</h3></a></li>
+                    <li><a href="services.html"><h3>OUR SERVICES</h3></a></li>
+                    <li><a href="Job.html"><h3>JOB OPENINGS</h3></a></li>
+                    <li><a href="TrainingPrograms.html"><h3>TRAINING PROGRAMS</h3></a></li>
+                    <li><a href="contact.html"><h3>CONTACT US</h3></a></li>
+                </ul>
+           </div>
+           <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav><br><br>
+        <h1>Job Openings<br><br>
+            <h3>"Looking for your next big career move? 🌟 Explore our latest job openings now! 💼</h3></h1> 
+    </section>
+
+    <section class="sub-header1">
+        <nav>
+           <div class="nav-links1">
+            <h1>Job Listing</h1>
+            <ul>
+                <li><a href="level5.html"><h3>Level 5</h3></a></li>
+                <li><a href="level4.html"><h3>Level 4</h3></a></li>
+                <li><a href="level3.html"><h3>Level 3</h3></a></li>
+            </ul>
+           </div>
+        </nav>
+    </section>
+
+    <div class="job-listing">
+        <div class="job-card">
+            <div class="job-details">
+                <img src="https://tse4.mm.bing.net/th?id=OIP.WJtCFuMIoIjDuSeR3rEFqwHaEK&pid=Api&P=0&h=180" alt="Logo">
+                <div class="job-info">
+                    <h4>Web Developer</h4>
+                    <p>Rewa, INDIA | Full Time | $123 - $456</p>
+                </div>
+            </div>
+            <button class="apply-btn"><a href="#">Apply Now</a></button>
+        </div>
+
+        <div class="job-card">
+            <div class="job-details">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.acnO4BtIteePL-mMgP7f9QHaEK&pid=Api&P=0&h=180" alt="Logo">
+                <div class="job-info">
+                    <h4>Marketing Manager</h4>
+                    <p>Rewa, INDIA | Full Time | $123 - $456</p>
+                </div>
+            </div>
+            <button class="apply-btn"><a href="#">Apply Now</a></button>
+        </div>
+
+        <div class="job-card">
+            <div class="job-details">
+                <img src="https://tse4.mm.bing.net/th?id=OIP.WJtCFuMIoIjDuSeR3rEFqwHaEK&pid=Api&P=0&h=180" alt="Logo">
+                <div class="job-info">
+                    <h4>Product Designer</h4>
+                    <p>Rewa, INDIA | Full Time | $123 - $456</p>
+                </div>
+            </div>
+            <button class="apply-btn"><a href="#">Apply Now</a></button>
+        </div>
+    </div>
+
+    <section class="footer">
+        <p><h4 style="font-size: 20px; padding:0.56cm">"Your Gateway to Learning, Growth, and Career Success"</h4></p>
+        <h2>Let's Stay Connected</h2>
+        <div class="icons">
+            <i style="font-size:20px;color:blue" class="fa">&#xf082;</i>
+            <i style="font-size:20px;color:rgb(43, 17, 192)" class="fa">&#xf081;</i>
+            <a href="#"><i style="font-size:20px;color:brown" class="fa">&#xf16d;</i></a>
+            <a href="#"><i style="font-size:20px;color:rgb(79, 6, 214)" class="fa">&#xf08c;</i></a>
+        </div>
+        <div class="additional-footer">
+          <span class="footer-text">© 2025 JOB PORTAL. All rights reserved.</span>
+        </div>
+    </section>
+
+    <script>
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>

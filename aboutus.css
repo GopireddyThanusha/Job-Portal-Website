@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 6%;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+.nav-links ul {
+    list-style: none;
+}
+
+.nav-links ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-links ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+/* HEADER */
+.sub-header {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://www.teachhub.com/wp-content/uploads/2020/09/Sept-9-Benefits-of-Group-Work_web-2048x1365.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+}
+
+.sub-header h1 {
+    margin-top: 100px;
+    font-size: 40px;
+}
+
+/* SECTIONS */
+.about-us {
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+}
+
+.about-col, .about-col1 {
+    flex: 1;
+}
+
+.about-col3 {
+    flex: 1;
+    border: 1px solid #444;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.about-col3 i {
+    font-size: 120px;
+}
+.about-col3 h5 {
+    font-size: 200px;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #333;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #dbeff3;
+}
+
+/* FOOTER */
+.footer {
+    background: #eaeaf3;
+    text-align: center;
+    padding: 40px;
+}
+
+.icons i {
+    margin: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.additional-footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* HAMBURGER */
+nav .fa {
+    display: none;
+    font-size: 22px;
+    cursor: pointer;
+}.about-col3{
+    flex-basis:48%;
+    padding: 25px 15px;
+    text-align: center;        /* Center text */
+    border:1px solid black;
+    border-radius: 1cm;
+    display: flex;
+    flex-direction: column;    /* Align image and text vertically */
+    align-items: center;
+    justify-content: space-between;
+    min-height: 400px;         /* Same height for both boxes */
+    box-sizing: border-box;
+}
+.about-col3 img{
+    width: 100px;               /* Same image size */
+    height: 100px;
+    border-radius: 10px;
+    margin-bottom: 15px;       /* Space between image and text */
+}
+.about-col3 h1{
+    font-size: 30px;            /* Same heading size */
+    margin-bottom: 10px;
+}
+.about-col3 p{
+    font-size: 18px;            /* Same text size */
+    text-align: center;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    nav .fa {
+        display: block;
+        color: white;
+    }
+
+    .nav-links {
+        position: fixed;
+        background: #111;
+        height: 100vh;
+        width: 240px;
+        top: 0;
+        right: -240px;
+        transition: 0.5s;
+        padding-top: 60px;
+        z-index: 100;
+    }
+
+    .nav-links ul li {
+        display: block;
+        margin: 20px;
+    }
+
+    .nav-links .fa-times {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        color: white;
+    }
+
+    .row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-col3{
+    flex-basis:48%;
+    padding: 25px 15px;
+    text-align: center;        /* Center text */
+    border:1px solid black;
+    border-radius: 1cm;
+    display: flex;
+    flex-direction: column;    /* Align image and text vertically */
+    align-items: center;
+    justify-content: space-between;
+    min-height: 400px;         /* Same height for both boxes */
+    box-sizing: border-box;
+}
+.about-col3 img{
+    width: 100px;               /* Same image size */
+    height: 100px;
+    border-radius: 10px;
+    margin-bottom: 15px;       /* Space between image and text */
+}
+.about-col3 h1{
+    font-size: 30px;            /* Same heading size */
+    margin-bottom: 10px;
+}
+.about-col3 p{
+    font-size: 18px;            /* Same text size */
+    text-align: center;
+}
+@media (max-width: 768px){
+    .about-col3{
+        flex-basis: 90%;        /* Stacks vertically on mobile */
+        min-height: auto;       /* Let height adjust naturally */
+    }
+}
+
+}

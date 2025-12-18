@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerHub Website</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- ================= HEADER WITH CAROUSEL ================= -->
+<section class="header">
+
+    <!-- Carousel -->
+    <div class="carousel">
+        <div class="slides fade active"
+             style="background-image:url('https://images.ctfassets.net/p03bi75xct27/750V6FmX61A3KR4XRbmmkO/f1ba3d4da4d0bc68f25fca75f1383012/Micromanagement_Blog.jpg')"></div>
+        <div class="slides fade"
+             style="background-image:url('https://cdn.pixabay.com/photo/2016/11/29/09/32/people-1868750_1280.jpg')"></div>
+        <div class="slides fade"
+             style="background-image:url('https://cdn.pixabay.com/photo/2015/01/08/18/26/write-593333_1280.jpg')"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <img src="https://www.freepnglogos.com/uploads/logo-3d-png/3d-company-logos-design-logo-online-2.png">
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="aboutus.html">ABOUT US</a></li>
+                <li><a href="ourservices.html">OUR SERVICES</a></li>
+                <li><a href="job.html">JOB OPENINGS</a></li>
+                <li><a href="training.html">TRAINING PROGRAMS</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- TEXT -->
+    <div class="text-box">
+        <h1>CareerHub</h1>
+        <h2>Where talent meets opportunity 🎓</h2>
+        <p>Browse job listings and enroll in industry-ready training programs.</p>
+        <p> "Build your future today – browse job listings and enroll in top-notch training programs designed to elevate your career"</p>
+            <a href="https://drive.google.com/file/d/14XvbI8OMCokDe5NMUN5WwznM34vRA2v-/view?usp=drivesdk" class="hero-btn"><h3>Visit to know More</h3></a>
+
+        
+    </div>
+</section>
+
+<!-- ================= TYPES SECTION ================= -->
+<section class="types">
+    <h1>Career Growth & Opportunities Hub 🎓</h1>
+
+    <div class="row">
+        <div class="types-col">
+            <h3>Training Programs 📘</h3>
+            <p>Learn, grow and succeed with expert-led training.</p>
+            <a href="training.html" class="hero-btn1">View</a>
+        </div>
+
+        <div class="types-col1">
+            <h3>Job Openings 🔍</h3>
+            <p>Find jobs that perfectly match your skills.</p>
+            <a href="job.html" class="hero-btn1">View</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta">
+    <h1>Want to explore more opportunities?</h1>
+    <a href="aboutus.html" class="hero-btn">CLICK HERE</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<section class="footer">
+    <h3>Let's Stay Connected</h3>
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-twitter"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-linkedin"></i>
+</section>
+
+<div class="additional-footer">
+    © 2025 JOB PORTAL All rights reserved.
+</div>
+
+<!-- ================= SCRIPTS ================= -->
+<script>
+    // Mobile Menu
+    var navlinks = document.getElementById("navlinks");
+    function showMenu() {
+        navlinks.style.right = "0";
+    }
+    function hideMenu() {
+        navlinks.style.right = "-200px";
+    }
+
+    // Carousel
+    let slideIndex = 0;
+    const slides = document.querySelectorAll(".slides");
+
+    function showSlides() {
+        slides.forEach(slide => slide.classList.remove("active"));
+        slideIndex++;
+        if (slideIndex > slides.length) { slideIndex = 1; }
+        slides[slideIndex - 1].classList.add("active");
+        setTimeout(showSlides, 4000);
+    }
+    showSlides();
+</script>
+
+</body>
+</html>

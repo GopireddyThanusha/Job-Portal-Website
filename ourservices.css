@@ -1,0 +1,248 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* ================= HEADER ================= */
+.sub-header9 {
+    height: 50vh;
+    width: 100%;
+    background:
+      linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("https://www.humanesources.com/wp-content/uploads/Student-Employees-1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav-links {
+    flex: 1;
+    text-align: right;
+}
+
+.nav-links ul {
+    list-style: none;
+}
+
+.nav-links ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.nav-links ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links ul li::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: white;
+    margin: auto;
+    transition: 0.3s;
+}
+.nav-links ul li:hover::after {
+    width: 100%;
+}
+
+/* ===== Hamburger ===== */
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= HEADER TEXT ================= */
+.sub-header9 h1 {
+    margin-top: 90px;
+    font-size: 42px;
+}
+.sub-header9 h2 {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+/* ================= MAIN ================= */
+main {
+    background: #dbd6d6;
+    padding: 40px 0;
+}
+
+/* ================= CAROUSEL ================= */
+.wrapper {
+    max-width: 1200px;
+    margin: auto;
+    position: relative;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.wrapper i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 10;
+}
+.wrapper i:first-child { left: 10px; }
+.wrapper i:last-child { right: 10px; }
+
+.carousel {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% / 3) - 20px);
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+}
+.carousel::-webkit-scrollbar { display: none; }
+
+/* ================= CARD ================= */
+.carousel .card {
+    scroll-snap-align: start;
+    background: #4a667d;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Image Fix */
+.card .img {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.card .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text */
+.carousel .card h2 {
+    font-size: 18px;
+    margin: 12px 0 6px;
+    color: white;
+    text-align: center;
+}
+.carousel .card span {
+    font-size: 14px;
+    color: #e1e1e1;
+    text-align: center;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #7c7e7a;
+    color: black;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+footer {
+    background:
+      linear-gradient(to top, rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url("https://img.freepik.com/free-photo/top-view-desk-concept-with-copy-space_23-2148223124.jpg");
+    background-size: cover;
+    color: white;
+    padding: 30px 10px;
+}
+
+footer img {
+    width: 150px;
+    margin-top: 15px;
+}
+
+/* Icons */
+.icons .fa {
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* Copyright */
+.additional-footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .carousel {
+        grid-auto-columns: calc((100% / 2) - 15px);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -260px;
+        width: 250px;
+        height: 100%;
+        background: rgba(0,0,0,0.95);
+        transition: 0.3s;
+        text-align: center;
+        padding-top: 80px;
+        z-index: 100;
+    }
+    .nav-links ul li {
+        display: block;
+        margin: 20px 0;
+    }
+    .nav-links.active {
+        right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .carousel {
+        grid-auto-columns: 100%;
+    }
+    .sub-header9 h1 {
+        font-size: 32px;
+    }
+}
